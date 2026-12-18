@@ -91,13 +91,6 @@ Then launch the application:
 ```bash
 python app.py
 ```
-## Application Screenshots
-
-### Main Prediction Screen
-![Main Screen](screenshots/main-screen.png)
-
-### Prediction History Screen
-![History Screen](screenshots/history-screen.png)
 
 ## Disclaimer
 
