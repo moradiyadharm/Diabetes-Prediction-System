@@ -63,7 +63,7 @@ The model uses these 8 input features:
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/moradiyadharm/Diabetes-Prediction-System.git
 ```
 
 Navigate to the project folder:
@@ -91,6 +91,13 @@ Then launch the application:
 ```bash
 python app.py
 ```
+## Application Screenshots
+
+### Main Prediction Screen
+![Main Screen](screenshots/main-screen.png)
+
+### Prediction History Screen
+![History Screen](screenshots/history-screen.png)
 
 ## Disclaimer
 
